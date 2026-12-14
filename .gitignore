@@ -1,0 +1,51 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# ML artifacts & datasets (keep directory structure via .gitkeep)
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/dataset/train/*/*
+!ml/data/dataset/train/*/.gitkeep
+ml/data/dataset/val/*/*
+!ml/data/dataset/val/*/.gitkeep
+ml/data/dataset/test/*/*
+!ml/data/dataset/test/*/.gitkeep
+ml/checkpoints/*
+!ml/checkpoints/.gitkeep
+ml/exports/*
+!ml/exports/.gitkeep
+ml/evaluation/*
+!ml/evaluation/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Firebase & Google Cloud service account private keys
+*service-account*.json
+*firebase-adminsdk*.json
+secrets/

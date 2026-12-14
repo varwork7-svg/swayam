@@ -1,0 +1,34 @@
+# ==============================================================================
+# SWAYAM ML Model Development & Training Dependencies
+# ==============================================================================
+# Target Environment: Dedicated virtual environment for ML training & export
+# Python Compatibility: Python 3.13.x compatible versions
+# NOTE: Do NOT install these packages into the production FastAPI virtual environment!
+# ==============================================================================
+
+# Core Deep Learning Framework (Transfer Learning with MobileNetV3)
+# Note: PyTorch officially added Python 3.13 support in version 2.5.0+.
+torch>=2.5.0
+torchvision>=0.20.0
+
+# Scientific Computing & Data Processing
+# Note: NumPy 2.1.0+ and Pillow 11.0.0+ provide pre-built Python 3.13 wheels.
+numpy>=2.1.0
+Pillow>=11.0.0
+
+# Metrics, Evaluation & Deduplication
+# Note: scikit-learn 1.5.2+ and imagehash 4.3.1+ (via scipy 1.14+) support Python 3.13.
+scikit-learn>=1.5.2
+imagehash>=4.3.1
+
+# Progress Bars & CLI Utilities
+tqdm>=4.66.0
+
+# Visualization & Performance Evaluation (Confusion Matrix, Loss Curves)
+matplotlib>=3.9.2
+seaborn>=0.13.2
+
+# Model Export & Inference Validation
+# Note: onnx 1.17.0+ and onnxruntime 1.20.0+ provide Python 3.13 wheels.
+onnx>=1.17.0
+onnxruntime>=1.20.0

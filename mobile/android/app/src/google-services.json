@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181840573162",
+    "project_id": "swayam-d03ba",
+    "storage_bucket": "swayam-d03ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181840573162:android:17728d43b7606072599d93",
+        "android_client_info": {
+          "package_name": "com.swayam.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUkfX8R1sDepGcnseJ568bvVoGVVyFC-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

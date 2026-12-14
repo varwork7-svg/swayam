@@ -1,0 +1,95 @@
+{
+  "model_name": "swayam_mobilenetv3_small.onnx",
+  "model_format": "ONNX",
+  "architecture": "mobilenet_v3_small",
+  "file_size_bytes": 6097436,
+  "file_size_mb": 5.81,
+  "onnx_opset": 17,
+  "ir_version": 8,
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "data_type": "float32",
+    "channels_order": "NCHW",
+    "color_space": "RGB"
+  },
+  "output": {
+    "name": "output",
+    "shape": [
+      1,
+      4
+    ],
+    "data_type": "float32",
+    "num_classes": 4,
+    "representation": "raw_logits"
+  },
+  "canonical_classes": [
+    "fire",
+    "road_accident",
+    "flood",
+    "other"
+  ],
+  "class_to_idx": {
+    "fire": 0,
+    "road_accident": 1,
+    "flood": 2,
+    "other": 3
+  },
+  "idx_to_class": {
+    "0": "fire",
+    "1": "road_accident",
+    "2": "flood",
+    "3": "other"
+  },
+  "display_names": {
+    "fire": "Fire",
+    "road_accident": "Road Accident",
+    "flood": "Flood",
+    "other": "Other"
+  },
+  "preprocessing": {
+    "resize_dimensions": [
+      224,
+      224
+    ],
+    "interpolation": "BILINEAR",
+    "scale": "1/255.0 to [0.0, 1.0]",
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "source_checkpoint": {
+    "path": "ml/checkpoints/mobilenetv3_small_best.pt",
+    "best_epoch": 12,
+    "best_val_loss": 0.08719731511415116,
+    "best_val_accuracy": 0.96875,
+    "best_val_macro_f1": 0.96886636593495
+  },
+  "evaluation_summary": {
+    "test_accuracy": 0.9513,
+    "test_macro_f1": 0.9517,
+    "test_loss": 0.1802
+  },
+  "export_metadata": {
+    "exported_at": "2026-09-25T10:28:43.780890+00:00",
+    "python_version": "3.13.2",
+    "pytorch_version": "2.8.0+cpu",
+    "torchvision_version": "0.23.0+cpu",
+    "onnx_version": "1.23.0",
+    "onnxruntime_version": "1.30.0"
+  }
+}

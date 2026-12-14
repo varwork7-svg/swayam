@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw datasets & media files
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed train/val/test datasets
+data/dataset/train/*/*
+!data/dataset/train/*/.gitkeep
+data/dataset/val/*/*
+!data/dataset/val/*/.gitkeep
+data/dataset/test/*/*
+!data/dataset/test/*/.gitkeep
+
+# Checkpoints and model weights
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+
+# Model exports
+exports/*
+!exports/.gitkeep
+*.onnx
+
+# Evaluation outputs, metrics, and confusion matrices
+evaluation/*
+!evaluation/.gitkeep
+*.png
+*.svg
+*.pdf
+
+# Virtual environment, temporary tests, and logs
+.venv/
+venv/
+.pytest_cache/
+.coverage
+*.log

@@ -1,0 +1,14 @@
+# SWAYAM Dataset Source Manifest Template
+# Document each collected raw image with source provenance and licensing.
+# Fields:
+#   filename: Base filename of the image as placed in ml/data/raw/<class>/
+#   class: One of {fire, road_accident, flood, other}
+#   source: Name of organization, platform, or photographer (e.g. Unsplash, Wikimedia, Pexels, Disaster-Dept)
+#   license: License under which the media was acquired (e.g. CC0, CC-BY-4.0, Pexels-License, Public-Domain)
+#   source_url: Direct URL or reference link to the original media item
+#
+filename,class,source,license,source_url
+example_building_fire_01.jpg,fire,Unsplash,Unsplash-License,https://unsplash.com/photos/example-id
+example_highway_collision_01.jpg,road_accident,Wikimedia,CC-BY-4.0,https://commons.wikimedia.org/wiki/File:Example.jpg
+example_street_flood_01.jpg,flood,Pexels,CC0,https://www.pexels.com/photo/example-id
+example_rockslide_debris_01.jpg,other,Wikimedia,Public-Domain,https://commons.wikimedia.org/wiki/File:Example_rockfall.jpg
